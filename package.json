@@ -1,0 +1,10 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "Notes REST API with JWT auth, tags, search and pagination (Express + SQLite)",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "test": "node --test --no-warnings" },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^4.19.2", "jsonwebtoken": "^9.0.2" }
+}
